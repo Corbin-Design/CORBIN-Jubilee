@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CORBIN — Screen Printing Ops</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .parallax { background-attachment: fixed; background-position: center; background-repeat: no-repeat; background-size: cover; }
+      details[open] > summary .chev { transform: rotate(180deg); }
+    </style>
+  </head>
+  <body class="min-h-screen bg-[#0f0f0e] text-[#e8e5e0] selection:bg-[#d5c7a1] selection:text-[#1b1a18]">
+    <!-- Header -->
+    <header class="sticky top-0 z-40 backdrop-blur bg-black/30 border-b border-white/10">
+      <div class="mx-auto max-w-7xl px-4 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <img src="corbin-logo.png" alt="CORBIN logo" class="h-9 w-9 rounded object-cover ring-1 ring-[#c8b383]/50" />
+          <h1 class="text-lg tracking-widest font-semibold uppercase text-[#c8b383]">CORBIN</h1>
+        </div>
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a href="#proposals" class="hover:text-[#c8b383] transition">Proposals</a>
+          <a href="#packages" class="hover:text-[#c8b383] transition">Package Details</a>
+          <a href="#timeline" class="hover:text-[#c8b383] transition">Timeline</a>
+          <a href="#contact" class="hover:text-[#c8b383] transition">Get Started</a>
+        </nav>
+        <a href="#contact" class="md:inline-block hidden rounded-full border border-[#c8b383] px-4 py-2 text-xs tracking-wider uppercase hover:bg-[#c8b383] hover:text-black transition">Book Intro Call</a>
+      </div>
+    </header>
+
+    <!-- Hero Slideshow with Parallax -->
+    <section id="hero" class="relative overflow-hidden">
+      <div class="relative h-[80vh] md:h-screen w-full">
+        <div id="heroSlide" class="absolute inset-0 bg-center bg-cover bg-fixed transition-opacity duration-700" style="background-image:url('hero1.jpg');"></div>
+        <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+          <div class="text-center px-6">
+            <p class="text-xs tracking-[0.25em] text-[#c8b383] uppercase">Aug–Dec 2025 • Pensacola</p>
+            <h2 id="heroCaption" class="mt-3 text-4xl md:text-6xl font-bold text-white uppercase tracking-widest drop-shadow">Built by Hand</h2>
+            <div class="mt-6 flex flex-wrap justify-center gap-3">
+              <a href="#proposals" class="rounded-xl bg-[#c8b383] text-black px-5 py-3 text-sm font-semibold hover:opacity-90">See Pricing Options</a>
+              <a href="#packages" class="rounded-xl border border-[#c8b383] px-5 py-3 text-sm hover:bg-white/5">View Package Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proposals (overview cards + PDF buttons) -->
+    <section id="proposals" class="border-t border-white/10">
+      <div class="mx-auto max-w-7xl px-4 py-20">
+        <div class="flex items-end justify-between flex-wrap gap-4">
+          <h3 class="text-3xl md:text-4xl font-semibold">Three Ways to Engage</h3>
+          <div class="flex gap-3">
+            <a href="screen_printing_proposal_deck.pdf" class="rounded-full border border-[#c8b383] px-5 py-2 text-sm hover:bg-[#c8b383] hover:text-black transition">Download Proposal Deck (PDF)</a>
+            <a href="screen_printing_profit_projection.pdf" class="rounded-full border border-[#c8b383] px-5 py-2 text-sm hover:bg-[#c8b383] hover:text-black transition">Download Profit Projection (PDF)</a>
+          </div>
+        </div>
+
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div class="rounded-3xl border border-white/10 bg-white/[0.02] p-6">
+            <h4 class="text-xl font-semibold">Flat Project Fee</h4>
+            <p class="mt-2 text-sm text-[#cbc6bd]">One-time investment covers setup, training, and handoff by December.</p>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li class="flex gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-[#c8b383]"></span> Shop layout, press/dryer install & calibration</li>
+              <li class="flex gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-[#c8b383]"></span> 3 volunteer trainings + manuals & checklists</li>
+              <li class="flex gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-[#c8b383]"></span> First production run oversight & QC system</li>
+            </ul>
+            <div class="mt-6 pt-6 border-t border-white/10">
+              <div class="text-sm text-[#a79a7a]">Investment</div>
+              <div class="text-3xl font-semibold">$18,000</div>
+            </div>
+          </div>
+
+          <div class="rounded-3xl border border-[#c8b383] bg-white/[0.03] p-6">
+            <div class="text-xs uppercase tracking-widest text-[#c8b383]">Most Popular</div>
+            <h4 class="mt-1 text-xl font-semibold">Base + Commission</h4>
+            <p class="mt-2 text-sm text-[#cbc6bd]">$3,000/month base + $2 per shirt produced/sold through December.</p>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li class="flex gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-[#c8b383]"></span> 20 hrs/week hands‑on oversight</li>
+              <li class="flex gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-[#c8b383]"></span> Monthly ops review + volunteer support</li>
+              <li class="flex gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-[#c8b383]"></span> Commission reported from production logs</li>
+            </ul>
+            <div class="mt-6 pt-6 border-t border-white/10">
+              <div class="text-sm text-[#a79a7a]">Compensation</div>
+              <div class="text-3xl font-semibold">$3,000/mo + $2/shirt</div>
+            </div>
+          </div>
+
+          <div class="rounded-3xl border border-white/10 bg-white/[0.02] p-6">
+            <h4 class="text-xl font-semibold">Hybrid Model</h4>
+            <p class="mt-2 text-sm text-[#cbc6bd]">$2,500/month base + $2 per shirt + advisory support included.</p>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li class="flex gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-[#c8b383]"></span> 20 hrs/week (80 hrs/mo) included</li>
+              <li class="flex gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-[#c8b383]"></span> Additional hours at $50/hr</li>
+              <li class="flex gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-[#c8b383]"></span> Quarterly refresher trainings</li>
+            </ul>
+            <div class="mt-6 pt-6 border-t border-white/10">
+              <div class="text-sm text-[#a79a7a]">Compensation</div>
+              <div class="text-3xl font-semibold">$2,500/mo + $2/shirt</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Package Details (expandable) -->
+    <section id="packages" class="border-t border-white/10 bg-[#121212]">
+      <div class="mx-auto max-w-7xl px-4 py-20">
+        <div class="flex items-end justify-between flex-wrap gap-4">
+          <h3 class="text-3xl md:text-4xl font-semibold">Package Details</h3>
+          <p class="text-sm text-[#b6b1a8]">Everything that’s included, who it’s for, and how we’ll deliver it.</p>
+        </div>
+
+        <div class="mt-8 space-y-4">
+          <!-- Flat Project Fee Details -->
+          <details class="group rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <summary class="flex items-center justify-between cursor-pointer list-none">
+              <span class="text-lg font-semibold">Flat Project Fee — $18,000</span>
+              <svg class="chev h-5 w-5 text-[#c8b383] transition-transform" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.08z" clip-rule="evenodd"/></svg>
+            </summary>
+            <div class="mt-4 grid md:grid-cols-3 gap-6 text-sm">
+              <div>
+                <h5 class="font-semibold text-[#c8b383]">Scope</h5>
+                <ul class="mt-2 space-y-2">
+                  <li>Complete shop setup (press, dryer, venting, layout)</li>
+                  <li>Workflow design: screen prep, reclaim, ink mgmt, QC</li>
+                  <li>Volunteer manual (PDF) + laminated station checklists</li>
+                  <li>3 live training sessions + shadowed production run</li>
+                </ul>
+              </div>
+              <div>
+                <h5 class="font-semibold text-[#c8b383]">Deliverables</h5>
+                <ul class="mt-2 space-y-2">
+                  <li>Standard Operating Procedures (SOPs)</li>
+                  <li>Quality standards with pass/fail examples</li>
+                  <li>Vendor list + reorder templates (ink, screens, film)</li>
+                  <li>Shop map (zones, storage, safety)</li>
+                </ul>
+              </div>
+              <div>
+                <h5 class="font-semibold text-[#c8b383]">Best For</h5>
+                <p class="mt-2">Churches/nonprofits who want a clean handoff by December with minimal ongoing commitment.</p>
+                <div class="mt-4 text-xs text-[#a79a7a]">Payment: 50% at signing • 25% Oct • 25% Dec</div>
+              </div>
+            </div>
+          </details>
+
+          <!-- Base + Commission Details -->
+          <details class="group rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <summary class="flex items-center justify-between cursor-pointer list-none">
+              <span class="text-lg font-semibold">Base + Commission — $3,000/mo + $2/shirt</span>
+              <svg class="chev h-5 w-5 text-[#c8b383] transition-transform" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.08z" clip-rule="evenodd"/></svg>
+            </summary>
+            <div class="mt-4 grid md:grid-cols-3 gap-6 text-sm">
+              <div>
+                <h5 class="font-semibold text-[#c8b383]">Scope</h5>
+                <ul class="mt-2 space-y-2">
+                  <li>20 hrs/week leadership & production oversight</li>
+                  <li>Monthly ops review with action items</li>
+                  <li>Volunteer scheduling support + upskilling</li>
+                  <li>Commission based on production logs (auditable)</li>
+                </ul>
+              </div>
+              <div>
+                <h5 class="font-semibold text-[#c8b383]">Deliverables</h5>
+                <ul class="mt-2 space-y-2">
+                  <li>Monthly KPI report (throughput, rejects, on‑time)</li>
+                  <li>Process improvement log & maintenance schedule</li>
+                  <li>Design-to-press checklist (films, registration)</li>
+                  <li>End-of-year handoff packet</li>
+                </ul>
+              </div>
+              <div>
+                <h5 class="font-semibold text-[#c8b383]">Best For</h5>
+                <p class="mt-2">Teams expecting active merch pushes and wanting me financially aligned with sales volume.</p>
+                <div class="mt-4 text-xs text-[#a79a7a]">Paid monthly • Commission reported & paid monthly</div>
+              </div>
+            </div>
+          </details>
+
+          <!-- Hybrid Details -->
+          <details class="group rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <summary class="flex items-center justify-between cursor-pointer list-none">
+              <span class="text-lg font-semibold">Hybrid — $2,500/mo + $2/shirt</span>
+              <svg class="chev h-5 w-5 text-[#c8b383] transition-transform" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.08z" clip-rule="evenodd"/></svg>
+            </summary>
+            <div class="mt-4 grid md:grid-cols-3 gap-6 text-sm">
+              <div>
+                <h5 class="font-semibold text-[#c8b383]">Scope</h5>
+                <ul class="mt-2 space-y-2">
+                  <li>20 hrs/week included; additional at $50/hr</li>
+                  <li>Quarterly refresher trainings & shop audits</li>
+                  <li>Creative/merch advisory + vendor coordination</li>
+                  <li>On‑call troubleshooting within 72h response</li>
+                </ul>
+              </div>
+              <div>
+                <h5 class="font-semibold text-[#c8b383]">Deliverables</h5>
+                <ul class="mt-2 space-y-2">
+                  <li>Updated SOPs as processes mature</li>
+                  <li>Skill matrix & training trackers for volunteers</li>
+                  <li>Quarterly improvement roadmap</li>
+                  <li>Year‑end sustainability report</li>
+                </ul>
+              </div>
+              <div>
+                <h5 class="font-semibold text-[#c8b383]">Best For</h5>
+                <p class="mt-2">Balanced budgets that still want upside tied to volume plus advisory continuity.</p>
+                <div class="mt-4 text-xs text-[#a79a7a]">Monthly base • Commission paid monthly</div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Month-by-Month Timeline with Deliverables -->
+    <section id="timeline" class="border-t border-white/10">
+      <div class="mx-auto max-w-7xl px-4 py-20">
+        <h3 class="text-3xl md:text-4xl font-semibold">Month‑by‑Month Timeline (Aug–Dec 2025)</h3>
+        <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6 text-sm">
+          <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <div class="text-xs uppercase tracking-widest text-[#a79a7a]">August</div>
+            <ul class="mt-3 space-y-2">
+              <li>Space audit, electrical/venting checklist</li>
+              <li>Press/dryer install schedule & safety plan</li>
+              <li>Vendor setup (inks, screens, consumables)</li>
+              <li>Shop layout map & materials flow</li>
+            </ul>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <div class="text-xs uppercase tracking-widest text-[#a79a7a]">September</div>
+            <ul class="mt-3 space-y-2">
+              <li>Calibration: off‑contact, exposure, registration</li>
+              <li>Volunteer Cohort 1: fundamentals + safety</li>
+              <li>SOP v1: reclaim, coating, drying, storage</li>
+              <li>Test prints & QC spec sheet</li>
+            </ul>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <div class="text-xs uppercase tracking-widest text-[#a79a7a]">October</div>
+            <ul class="mt-3 space-y-2">
+              <li>Initial production runs (two campaigns)</li>
+              <li>Defect analysis & process improvements</li>
+              <li>Volunteer skill assessments & coaching</li>
+              <li>SOP v2 + maintenance schedule</li>
+            </ul>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <div class="text-xs uppercase tracking-widest text-[#a79a7a]">November</div>
+            <ul class="mt-3 space-y-2">
+              <li>Volunteer Cohort 2: advanced techniques</li>
+              <li>Holiday/campaign throughput planning</li>
+              <li>Inventory controls & reorder templates</li>
+              <li>QA audits & corrective actions</li>
+            </ul>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+            <div class="text-xs uppercase tracking-widest text-[#a79a7a]">December</div>
+            <ul class="mt-3 space-y-2">
+              <li>Peak production support & on‑call fixes</li>
+              <li>Final SOPs + training archive (cloud drive)</li>
+              <li>Handoff workshop & leadership walkthrough</li>
+              <li>Year‑end report + next‑year roadmap</li>
+            </ul>
+          </div>
+        </div>
+        <div class="mt-10 rounded-2xl border border-white/10 bg-white/[0.02] p-6 text-[#b6b1a8]">
+          <p class="text-sm">Note: Under Base + Commission and Hybrid models, you’ll also receive monthly KPI snapshots (throughput, reject rate, on‑time %) and a living improvement log that carries into the handoff.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="border-t border-white/10">
+      <div class="mx-auto max-w-7xl px-4 py-20">
+        <h3 class="text-3xl md:text-4xl font-semibold mb-6">Ready to launch your shop?</h3>
+        <form class="grid gap-3 max-w-md">
+          <input placeholder="Name" class="bg-black/30 rounded-xl px-4 py-3 ring-1 ring-white/10 focus:ring-[#c8b383]" />
+          <input placeholder="Email" class="bg-black/30 rounded-xl px-4 py-3 ring-1 ring-white/10 focus:ring-[#c8b383]" />
+          <textarea placeholder="Your goals" rows="4" class="bg-black/30 rounded-xl px-4 py-3 ring-1 ring-white/10 focus:ring-[#c8b383]"></textarea>
+          <button type="button" class="rounded-xl bg-[#c8b383] text-black px-5 py-3 text-sm font-semibold hover:opacity-90">Book Intro Call</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="border-t border-white/10">
+      <div class="mx-auto max-w-7xl px-4 py-10 text-xs text-[#9f9a91] flex items-center justify-between">
+        <p>© 2025 CORBIN • Built for the field</p>
+        <div class="flex items-center gap-4">
+          <a href="#proposals" class="hover:text-[#c8b383]">Pricing</a>
+          <a href="#packages" class="hover:text-[#c8b383]">Package Details</a>
+          <a href="#timeline" class="hover:text-[#c8b383]">Timeline</a>
+          <a href="#contact" class="hover:text-[#c8b383]">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function(){
+        const images = [
+          {src:'hero1.jpg', caption:'Built by Hand'},
+          {src:'hero2.jpg', caption:'Crafted with Color'},
+          {src:'hero3.jpg', caption:'Made to Last'}
+        ];
+        const slide = document.getElementById('heroSlide');
+        const caption = document.getElementById('heroCaption');
+        let i = 0;
+        images.forEach(item => { const img = new Image(); img.src = item.src; });
+        setInterval(()=>{
+          i = (i + 1) % images.length;
+          slide.style.opacity = '0';
+          setTimeout(()=>{
+            slide.style.backgroundImage = `url('${images[i].src}')`;
+            caption.textContent = images[i].caption;
+            slide.style.opacity = '1';
+          }, 400);
+        }, 6000);
+        window.addEventListener('scroll', ()=>{
+          const y = window.scrollY * 0.2;
+          slide.style.backgroundPosition = `center calc(50% + ${y}px)`;
+        });
+      })();
+    </script>
+  </body>
+</html>
